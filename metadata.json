@@ -1,0 +1,6 @@
+{
+  "name": "MediTrack Reminder",
+  "description": "Elderly-friendly medication scheduling, automatic reminders, prescription scanning, caregiver alerts, emergency SOS, and AI healthcare assistant.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
